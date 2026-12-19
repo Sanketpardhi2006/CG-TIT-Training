@@ -40,7 +40,5 @@ public class HotelRoom {
 
         System.out.println("Nightly Rate : Rs " + String.format("%.2f", rate));
         System.out.println(nights + "-Night Total: Rs " + String.format("%.2f", total));
-
-        sc.close();
     }
 }
