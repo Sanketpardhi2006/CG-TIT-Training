@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class SmartTharmostat {
+    public static void main(String args[]) {
+        Scanner sc=new Scanner(System.in);
+        char season = 'S';
+        int temp = 26;
+        if (season == 'S') {
+
+            if (temp > 28) {
+                System.out.println(" High Cool");
+            } else if (temp >= 23) {
+                System.out.println(" Eco Cool");
+            } else {
+                System.out.println("Fan Only");
+            }
+
+
+        } else if (season == 'W') {
+            if (temp < 16) {
+                System.out.println("high heat");
+            } else if (temp <= 22) {
+                System.out.println("Echo heat");
+            } else {
+                System.out.println("fan only");
+            }
+        }
+    }
+}
