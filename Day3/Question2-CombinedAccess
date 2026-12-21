@@ -1,0 +1,24 @@
+import java.util.Scanner;
+public class CombinedAccess {
+    public static void main(String args[]){
+        int code = 5;
+
+        if ((code / 1) % 2 == 1) {
+            System.out.print("View --Yes ");
+        } else {
+            System.out.print(" View --No ");
+        }
+
+        if((code / 2) % 2 ==1){
+            System.out.println("Edit--yes");
+        }else{
+            System.out.println("Edit--no");
+        }
+
+        if((code / 4) % 2 ==1){
+            System.out.println("Delete--yes");
+        }else{
+            System.out.println("Delete--no");
+        }
+    }
+}
