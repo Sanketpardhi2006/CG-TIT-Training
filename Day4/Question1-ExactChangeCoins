@@ -1,0 +1,47 @@
+import java.util.Scanner;
+public class ExactChangeCoins {
+    public static void main(String args[]){
+
+        int change = 2000 - 637;
+
+        System.out.println("Change Rs " + change);
+
+        int n;
+
+        n = change / 500;
+        System.out.print("500x" + n + " | ");
+        change = change % 500;
+
+
+        n = change / 200;
+        System.out.print("200x" + n + " | ");
+        change = change % 200;
+
+        n = change / 100;
+        System.out.print("100x" + n + " | ");
+        change = change % 100;
+
+        n = change / 50;
+        System.out.print("50x" + n + " | ");
+        change = change % 50;
+
+        n = change / 20;
+        System.out.print("20x" + n + " | ");
+        change = change % 20;
+
+        n = change / 10;
+        System.out.print("10x" + n + " | ");
+        change = change % 10;
+
+        n = change / 5;
+        System.out.print("5x" + n + " | ");
+        change = change % 5;
+
+        n = change / 2;
+        System.out.print("2x" + n + " | ");
+        change = change % 2;
+
+        n = change / 1;
+        System.out.print("1x" + n);
+    }
+}
