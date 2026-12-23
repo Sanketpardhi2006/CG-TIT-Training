@@ -1,0 +1,40 @@
+import java.util.Scanner;
+public class ParcelDelivery {
+    public static void main(String args[]){
+        boolean fragile = true;
+        boolean perishable = false;
+        boolean express = true;
+        int distance = 250;
+
+        int score = 0;
+
+        if (fragile == true) {
+            score = score + 40;
+        }
+
+        if (perishable == true) {
+            score = score + 50;
+        }
+
+        if (express == true) {
+            score = score + 30;
+        }
+
+        if (distance > 200) {
+            score = score + 20;
+        }
+
+        System.out.println("Score: " + score);
+
+        if (score >= 80) {
+            System.out.println("Tier1");
+        }
+        else if (score >= 40) {
+            System.out.println("Tier2");
+        }
+        else {
+            System.out.println("Tier3");
+        }
+
+    }
+}
