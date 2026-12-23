@@ -1,0 +1,32 @@
+import java.util.Scanner;
+public class terrainMap {
+    public static void main(String args[]){
+        int[][] a = {{3, 7, 8}, {9, 11, 13}, {15, 16, 17}};
+        int min, max, col;
+        for (int i = 0; i < 3; i++) {
+            min = a[i][0];
+            col = 0;
+
+            for (int j = 0; j < 3; j++) {
+                if (a[i][j] < min) {
+                    min = a[i][j];
+                    col = j;
+                }
+            }
+
+            max = a[0][col];
+
+            for (int j = 0; j < 3; j++) {
+                if (a[j][col] > max) {
+                    max = a[j][col];
+                }
+            }
+
+            if (min == max) {
+                System.out.println("Saddle Point: " + min);
+                System.out.println("Row: " + (i + 1));
+                System.out.println("Col: " + (col + 1));
+            }
+        }
+    }
+}
